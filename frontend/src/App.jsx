@@ -6,6 +6,7 @@ import From from './components/From'
 import Effect from './components/Effect'
 import Products from './components/Products'
 import ProductDetails from './components/ProductDetails'
+import Parent from './components/Parent'
 
 import { Routes, Route } from 'react-router-dom'
 
@@ -28,7 +29,7 @@ const App = () => {
 
         <Route path="/about" element={<About />} />
 
-        <Route path="/service" element={<Service />} />
+        <Route path="/services" element={<Service />} />
 
         <Route path="/contact" element={<Contact />} />
 
