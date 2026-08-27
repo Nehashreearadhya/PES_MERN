@@ -7,6 +7,7 @@ import Effect from './components/Effect'
 import Products from './components/Products'
 import ProductDetails from './components/ProductDetails'
 import Parent from './components/Parent'
+import SignIn from './pages/SignIn'
 
 import { Routes, Route } from 'react-router-dom'
 
@@ -15,6 +16,9 @@ import About from './pages/About'
 import Service from './pages/Service'
 import Contact from './pages/Contact'
 import Navbar from './components/Navbar'
+import Task from "./pages/Task";
+import "./App.css";
+
 
 
 const App = () => {
@@ -40,6 +44,9 @@ const App = () => {
         <Route path="/state" element={<State />} />
 
         <Route path="/user" element={<User />} />
+
+        <Route path="/login" element={<SignIn />} />
+        <Route path="/task" element={<Task />} />
 
         <Route path="/products" element={<Products />} />
 
